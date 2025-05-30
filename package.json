@@ -1,7 +1,7 @@
 {
-  "name": "apiwhite",
+  "name": "rommi",
   "version": "1.0.0",
-  "description": "API base para CRUD y autenticación JWT, reutilizable como un framework para futuros proyectos.",
+  "description": "ROMMI es una API base para CRUD y autenticación JWT, reutilizable como un framework para futuros proyectos.",
   "main": "src/server.js",
   "type": "module",
   "scripts": {
@@ -12,22 +12,23 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tu-usuario/apiwhite.git"
+    "url": "https://github.com/nachodiazcode/rommi.git"
   },
   "keywords": [
+    "rommi",
     "api",
     "nodejs",
     "express",
     "jwt",
     "crud",
-    "reusable"
+    "framework"
   ],
-  "author": "Tu Nombre <tuemail@example.com>",
+  "author": "Ignacio Sergio Díaz <ignaciosergiodiaz@gmail.com>",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/tu-usuario/apiwhite/issues"
+    "url": "https://github.com/nachodiazcode/rommi/issues"
   },
-  "homepage": "https://github.com/tu-usuario/apiwhite#readme",
+  "homepage": "https://github.com/nachodiazcode/rommi#readme",
   "dependencies": {
     "bcryptjs": "^2.4.3",
     "chalk": "^5.4.1",
